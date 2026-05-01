@@ -1,0 +1,26 @@
+<svg width="400" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5e6d3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8d4bc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5c2e0a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="600" fill="url(#border)" rx="15"/>
+  <rect x="10" y="10" width="380" height="580" fill="url(#bg)" rx="10"/>
+  
+  <text x="200" y="40" text-anchor="middle" font-family="serif" font-size="24" fill="#8b4513" font-weight="bold">魔术师</text>
+  
+  <circle cx="200" cy="230" r="50" fill="#4169e1" opacity="0.3"/>
+  <rect x="170" cy="280" width="60" height="120" rx="30" fill="#8b4513"/>
+  <circle cx="200" cy="200" r="25" fill="#8b4513"/>
+  <line x1="130" y1="240" x2="170" y2="280" stroke="#8b4513" stroke-width="3"/>
+  <line x1="230" y1="280" x2="270" y2="240" stroke="#8b4513" stroke-width="3"/>
+  <line x1="140" y1="330" x2="260" y2="330" stroke="#8b4513" stroke-width="3"/>
+  <rect x="20" y="530" width="360" height="40" fill="#8b4513" opacity="0.2" rx="5"/>
+  <text x="200" y="558" text-anchor="middle" font-family="serif" font-size="16" fill="#8b4513">1 - The Magician</text>
+</svg>

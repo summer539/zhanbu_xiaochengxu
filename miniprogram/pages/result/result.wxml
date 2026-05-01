@@ -1,0 +1,35 @@
+<!--pages/result/result.wxml-->
+<view class="container">
+  <view class="card">
+    <view class="title">占卜结果</view>
+    
+    <view class="tarot-cards" wx:if="{{selectedCards.length > 0}}">
+      <view class="tarot-card" wx:for="{{selectedCards}}" wx:key="id">
+        <image class="card-image" src="{{item.image}}" mode="aspectFill"></image>
+        <view class="card-name">{{item.name}}</view>
+        <view class="card-position">{{item.position}}</view>
+      </view>
+    </view>
+
+    <view class="result-content" wx:if="{{result}}">
+      <view class="section">
+        <view class="section-title">含义解读</view>
+        <view class="section-content">{{result.meaning}}</view>
+      </view>
+
+      <view class="section">
+        <view class="section-title">建议指引</view>
+        <view class="section-content">{{result.advice}}</view>
+      </view>
+    </view>
+
+    <view class="loading" wx:if="{{loading}}">
+      <view class="loading-text">塔罗牌占卜中...</view>
+    </view>
+  </view>
+
+  <view class="actions" wx:if="{{!loading}}">
+    <button class="action-btn secondary" bindtap="onReDivine">重新占卜</button>
+    <button class="action-btn primary" bindtap="onShare">分享结果</button>
+  </view>
+</view>

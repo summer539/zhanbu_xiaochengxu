@@ -1,0 +1,38 @@
+<!--pages/info/info.wxml-->
+<view class="container">
+  <view class="header">
+    <view class="title">个人信息</view>
+    <view class="subtitle">请填写您的信息，开启塔罗占卜之旅</view>
+  </view>
+  <view class="form-container">
+    <view class="form-item">
+      <view class="label">出生日期</view>
+      <picker mode="date" value="{{birthday}}" bindchange="onBirthdayChange">
+        <view class="picker {{birthday ? 'active' : ''}}">
+          {{birthday || '请选择出生日期'}}
+        </view>
+      </picker>
+    </view>
+
+    <view class="form-item">
+      <view class="label">性别</view>
+      <view class="gender-select">
+        <view class="gender-item {{gender === 1 ? 'active' : ''}}" bindtap="selectGender" data-gender="1">男</view>
+        <view class="gender-item {{gender === 2 ? 'active' : ''}}" bindtap="selectGender" data-gender="2">女</view>
+      </view>
+    </view>
+
+    <view class="form-item">
+      <view class="label">出生城市</view>
+      <input class="input" placeholder="请输入您的出生城市" value="{{city}}" bindinput="onCityInput" />
+    </view>
+
+    <view class="form-item">
+      <view class="label">占卜问题</view>
+      <textarea class="textarea" placeholder="请详细描述您想占卜的问题..." value="{{question}}" bindinput="onQuestionInput" maxlength="200" />
+      <view class="count">{{question.length}}/200</view>
+    </view>
+
+    <button class="submit-btn" disabled="{{!canSubmit}}" bindtap="onSubmit">开始占卜</button>
+  </view>
+</view>

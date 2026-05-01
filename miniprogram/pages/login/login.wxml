@@ -1,0 +1,21 @@
+<!--pages/login/login.wxml-->
+<view class="container">
+  <view class="header">
+    <view class="title">塔罗占卜</view>
+    <view class="subtitle">探寻命运的指引</view>
+  </view>
+  
+  <view class="content">
+    <button class="login-btn" open-type="getUserInfo" bindgetuserinfo="onGetUserInfo">
+      <image class="wechat-icon" src="/images/wechat.svg"></image>
+      微信一键登录
+    </button>
+  </view>
+  
+  <view class="footer">
+    <text class="desc">登录即表示您同意</text>
+    <text class="link">用户协议</text>
+    <text class="desc">和</text>
+    <text class="link">隐私政策</text>
+  </view>
+</view>
